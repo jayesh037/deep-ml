@@ -4,6 +4,6 @@ def matrixmul(a:list[list[int|float]],
             a=np.array(a)
             b=np.array(b)
             if(a.shape[1]==b.shape[0]):
-                return a.dot(b)
+                return (a.dot(b)).tolist()
             else:
                 return -1
